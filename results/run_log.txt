@@ -1,0 +1,71 @@
+data quality: fixed 2 negative values -> see aviation.data_quality_log
+loaded 4408 documents
+
+== q1_airports_per_airline
+                     airline  airport_count
+      American Airlines Inc.             29
+ Atlantic Southeast Airlines             29
+  Continental Air Lines Inc.             29
+        Delta Air Lines Inc.             29
+    ExpressJet Airlines Inc.             29
+     Northwest Airlines Inc.             29
+       United Air Lines Inc.             29
+       SkyWest Airlines Inc.             28
+             US Airways Inc.             28
+American Eagle Airlines Inc.             27 
+
+== q2_total_delays_2003_06
+ delayed_flights  total_flights
+           55200         332340 
+
+== q3_delay_causes_2003_06
+ carrier  late_aircraft  national_aviation_system  security  weather
+   12200          14503                     25822       318     2384 
+
+== q4_avg_cancelled_june_by_year
+ year  avg_cancelled
+ 2003      85.793103
+ 2004     184.034483
+ 2005     215.931034
+ 2006     224.137931
+ 2007     382.586207
+ 2008     251.551724
+ 2009     190.620690
+ 2010     187.000000
+ 2011     211.448276
+ 2012     135.310345 
+
+== q5_most_weather_affected
+airport  year    month  weather_delays
+    ATL  2007     July             812
+    ATL  2004 February             787
+    DFW  2004     June             729
+    DFW  2007     June             718
+    ATL  2007     June             712 
+
+== q6_on_time_ranking_2015
+airport  flights  on_time_rate
+    SLC   105957      0.869107
+    ATL   379498      0.844394
+    PDX    51634      0.838788
+    CLT   109895      0.833687
+    SEA   121292      0.832330
+    DTW   118311      0.828038
+    MSP   122751      0.827496
+    PHX   159743      0.826728
+    LAS   145900      0.813016
+    MDW    88497      0.809982 
+
+== q7_yearly_trend
+ year  flights  on_time_rate  cancel_rate  avg_delay_min
+ 2003  2373106      0.809971     0.014579      51.474984
+ 2004  4344735      0.777352     0.017939      52.924089
+ 2005  4373522      0.767294     0.019021      54.085432
+ 2006  4437952      0.748951     0.017683      55.628402
+ 2007  4538488      0.725985     0.022621      57.499999
+ 2008  4307649      0.752990     0.020348      58.642706
+ 2009  4038900      0.788162     0.014445      55.881780
+ 2010  4050772      0.798249     0.018519      55.513944
+ 2011  3923295      0.795480     0.019745      56.950020
+ 2012  3955389      0.818030     0.013524      57.810210 
+

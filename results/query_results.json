@@ -1,0 +1,464 @@
+{
+  "q1_airports_per_airline": [
+    {
+      "airline": "American Airlines Inc.",
+      "airport_count": 29
+    },
+    {
+      "airline": "Atlantic Southeast Airlines",
+      "airport_count": 29
+    },
+    {
+      "airline": "Continental Air Lines Inc.",
+      "airport_count": 29
+    },
+    {
+      "airline": "Delta Air Lines Inc.",
+      "airport_count": 29
+    },
+    {
+      "airline": "ExpressJet Airlines Inc.",
+      "airport_count": 29
+    },
+    {
+      "airline": "Northwest Airlines Inc.",
+      "airport_count": 29
+    },
+    {
+      "airline": "United Air Lines Inc.",
+      "airport_count": 29
+    },
+    {
+      "airline": "SkyWest Airlines Inc.",
+      "airport_count": 28
+    },
+    {
+      "airline": "US Airways Inc.",
+      "airport_count": 28
+    },
+    {
+      "airline": "American Eagle Airlines Inc.",
+      "airport_count": 27
+    },
+    {
+      "airline": "Frontier Airlines Inc.",
+      "airport_count": 27
+    },
+    {
+      "airline": "Alaska Airlines Inc.",
+      "airport_count": 26
+    },
+    {
+      "airline": "America West Airlines Inc.",
+      "airport_count": 26
+    },
+    {
+      "airline": "Comair Inc.",
+      "airport_count": 26
+    },
+    {
+      "airline": "Mesa Airlines Inc.",
+      "airport_count": 26
+    },
+    {
+      "airline": "JetBlue Airways",
+      "airport_count": 25
+    },
+    {
+      "airline": "Southwest Airlines Co.",
+      "airport_count": 25
+    },
+    {
+      "airline": "AirTran Airways Corporation",
+      "airport_count": 24
+    },
+    {
+      "airline": "Pinnacle Airlines Inc.",
+      "airport_count": 23
+    },
+    {
+      "airline": "ATA Airlines d/b/a ATA",
+      "airport_count": 22
+    },
+    {
+      "airline": "Endeavor Air Inc.",
+      "airport_count": 21
+    },
+    {
+      "airline": "Envoy Air",
+      "airport_count": 19
+    },
+    {
+      "airline": "Spirit Air Lines",
+      "airport_count": 19
+    },
+    {
+      "airline": "Virgin America",
+      "airport_count": 17
+    },
+    {
+      "airline": "Independence Air",
+      "airport_count": 16
+    },
+    {
+      "airline": "Atlantic Coast Airlines",
+      "airport_count": 13
+    },
+    {
+      "airline": "Hawaiian Airlines Inc.",
+      "airport_count": 8
+    },
+    {
+      "airline": "Aloha Airlines Inc.",
+      "airport_count": 2
+    }
+  ],
+  "q2_total_delays_2003_06": [
+    {
+      "delayed_flights": 55200,
+      "total_flights": 332340
+    }
+  ],
+  "q3_delay_causes_2003_06": [
+    {
+      "carrier": 12200,
+      "late_aircraft": 14503,
+      "national_aviation_system": 25822,
+      "security": 318,
+      "weather": 2384
+    }
+  ],
+  "q4_avg_cancelled_june_by_year": [
+    {
+      "year": 2003,
+      "avg_cancelled": 85.79310344827586
+    },
+    {
+      "year": 2004,
+      "avg_cancelled": 184.0344827586207
+    },
+    {
+      "year": 2005,
+      "avg_cancelled": 215.93103448275863
+    },
+    {
+      "year": 2006,
+      "avg_cancelled": 224.13793103448276
+    },
+    {
+      "year": 2007,
+      "avg_cancelled": 382.58620689655174
+    },
+    {
+      "year": 2008,
+      "avg_cancelled": 251.55172413793105
+    },
+    {
+      "year": 2009,
+      "avg_cancelled": 190.6206896551724
+    },
+    {
+      "year": 2010,
+      "avg_cancelled": 187.0
+    },
+    {
+      "year": 2011,
+      "avg_cancelled": 211.44827586206895
+    },
+    {
+      "year": 2012,
+      "avg_cancelled": 135.31034482758622
+    },
+    {
+      "year": 2013,
+      "avg_cancelled": 222.6551724137931
+    },
+    {
+      "year": 2014,
+      "avg_cancelled": 217.6206896551724
+    },
+    {
+      "year": 2015,
+      "avg_cancelled": 208.24137931034483
+    }
+  ],
+  "q5_most_weather_affected": [
+    {
+      "airport": "ATL",
+      "year": 2007,
+      "month": "July",
+      "weather_delays": 812
+    },
+    {
+      "airport": "ATL",
+      "year": 2004,
+      "month": "February",
+      "weather_delays": 787
+    },
+    {
+      "airport": "DFW",
+      "year": 2004,
+      "month": "June",
+      "weather_delays": 729
+    },
+    {
+      "airport": "DFW",
+      "year": 2007,
+      "month": "June",
+      "weather_delays": 718
+    },
+    {
+      "airport": "ATL",
+      "year": 2007,
+      "month": "June",
+      "weather_delays": 712
+    }
+  ],
+  "q6_on_time_ranking_2015": [
+    {
+      "airport": "SLC",
+      "flights": 105957,
+      "on_time_rate": 0.8691072793680455
+    },
+    {
+      "airport": "ATL",
+      "flights": 379498,
+      "on_time_rate": 0.8443944368613273
+    },
+    {
+      "airport": "PDX",
+      "flights": 51634,
+      "on_time_rate": 0.8387883952434443
+    },
+    {
+      "airport": "CLT",
+      "flights": 109895,
+      "on_time_rate": 0.8336867009418081
+    },
+    {
+      "airport": "SEA",
+      "flights": 121292,
+      "on_time_rate": 0.8323302443689609
+    },
+    {
+      "airport": "DTW",
+      "flights": 118311,
+      "on_time_rate": 0.8280379677291207
+    },
+    {
+      "airport": "MSP",
+      "flights": 122751,
+      "on_time_rate": 0.8274963136756524
+    },
+    {
+      "airport": "PHX",
+      "flights": 159743,
+      "on_time_rate": 0.826727931740358
+    },
+    {
+      "airport": "LAS",
+      "flights": 145900,
+      "on_time_rate": 0.8130157642220699
+    },
+    {
+      "airport": "MDW",
+      "flights": 88497,
+      "on_time_rate": 0.8099822592856255
+    },
+    {
+      "airport": "SAN",
+      "flights": 76414,
+      "on_time_rate": 0.809158007694925
+    },
+    {
+      "airport": "BWI",
+      "flights": 94105,
+      "on_time_rate": 0.8072578502736305
+    },
+    {
+      "airport": "IAD",
+      "flights": 37282,
+      "on_time_rate": 0.8046242154390859
+    },
+    {
+      "airport": "TPA",
+      "flights": 69062,
+      "on_time_rate": 0.8027279835510122
+    },
+    {
+      "airport": "DEN",
+      "flights": 214135,
+      "on_time_rate": 0.7979779111308287
+    },
+    {
+      "airport": "IAH",
+      "flights": 159910,
+      "on_time_rate": 0.7932649615408668
+    },
+    {
+      "airport": "MCO",
+      "flights": 120028,
+      "on_time_rate": 0.7917902489419135
+    },
+    {
+      "airport": "DCA",
+      "flights": 80617,
+      "on_time_rate": 0.7897093665107856
+    },
+    {
+      "airport": "DFW",
+      "flights": 260615,
+      "on_time_rate": 0.788488766955087
+    },
+    {
+      "airport": "MIA",
+      "flights": 75280,
+      "on_time_rate": 0.788403294367694
+    },
+    {
+      "airport": "PHL",
+      "flights": 72106,
+      "on_time_rate": 0.781308074224059
+    },
+    {
+      "airport": "FLL",
+      "flights": 79419,
+      "on_time_rate": 0.7788564449313137
+    },
+    {
+      "airport": "LAX",
+      "flights": 212435,
+      "on_time_rate": 0.7723256525525455
+    },
+    {
+      "airport": "BOS",
+      "flights": 118012,
+      "on_time_rate": 0.7702606514591737
+    },
+    {
+      "airport": "ORD",
+      "flights": 313514,
+      "on_time_rate": 0.769493547337599
+    },
+    {
+      "airport": "SFO",
+      "flights": 162136,
+      "on_time_rate": 0.7673311294222135
+    },
+    {
+      "airport": "JFK",
+      "flights": 102094,
+      "on_time_rate": 0.7642956491076851
+    },
+    {
+      "airport": "EWR",
+      "flights": 111485,
+      "on_time_rate": 0.7542629053235861
+    },
+    {
+      "airport": "LGA",
+      "flights": 108151,
+      "on_time_rate": 0.7090549324555483
+    }
+  ],
+  "q7_yearly_trend": [
+    {
+      "year": 2003,
+      "flights": 2373106,
+      "on_time_rate": 0.8099709831756357,
+      "cancel_rate": 0.014579205480075479,
+      "avg_delay_min": 51.47498359938771
+    },
+    {
+      "year": 2004,
+      "flights": 4344735,
+      "on_time_rate": 0.7773516681684843,
+      "cancel_rate": 0.0179389536991324,
+      "avg_delay_min": 52.924089081468004
+    },
+    {
+      "year": 2005,
+      "flights": 4373522,
+      "on_time_rate": 0.767294185327066,
+      "cancel_rate": 0.01902082577840011,
+      "avg_delay_min": 54.08543202193656
+    },
+    {
+      "year": 2006,
+      "flights": 4437952,
+      "on_time_rate": 0.7489506420979767,
+      "cancel_rate": 0.01768270589677401,
+      "avg_delay_min": 55.62840177550136
+    },
+    {
+      "year": 2007,
+      "flights": 4538488,
+      "on_time_rate": 0.7259849535792537,
+      "cancel_rate": 0.022620969803159113,
+      "avg_delay_min": 57.49999867190703
+    },
+    {
+      "year": 2008,
+      "flights": 4307649,
+      "on_time_rate": 0.7529903202419695,
+      "cancel_rate": 0.020347525993877402,
+      "avg_delay_min": 58.64270631289269
+    },
+    {
+      "year": 2009,
+      "flights": 4038900,
+      "on_time_rate": 0.788161875758251,
+      "cancel_rate": 0.01444477456733269,
+      "avg_delay_min": 55.88177992360363
+    },
+    {
+      "year": 2010,
+      "flights": 4050772,
+      "on_time_rate": 0.7982493213639277,
+      "cancel_rate": 0.018519432838974892,
+      "avg_delay_min": 55.51394439172907
+    },
+    {
+      "year": 2011,
+      "flights": 3923295,
+      "on_time_rate": 0.7954803296718702,
+      "cancel_rate": 0.01974539258454947,
+      "avg_delay_min": 56.95001956509587
+    },
+    {
+      "year": 2012,
+      "flights": 3955389,
+      "on_time_rate": 0.8180302872865349,
+      "cancel_rate": 0.013524333510559898,
+      "avg_delay_min": 57.810209531447946
+    },
+    {
+      "year": 2013,
+      "flights": 4108397,
+      "on_time_rate": 0.7866391685126827,
+      "cancel_rate": 0.015104187837738174,
+      "avg_delay_min": 58.50236068481597
+    },
+    {
+      "year": 2014,
+      "flights": 3824651,
+      "on_time_rate": 0.7678792130314636,
+      "cancel_rate": 0.021415810226867758,
+      "avg_delay_min": 58.38549868519202
+    },
+    {
+      "year": 2015,
+      "flights": 3870278,
+      "on_time_rate": 0.7990258064149397,
+      "cancel_rate": 0.015443335078255361,
+      "avg_delay_min": 60.92351511726476
+    },
+    {
+      "year": 2016,
+      "flights": 298634,
+      "on_time_rate": 0.8082234440820536,
+      "cancel_rate": 0.029454114400905455,
+      "avg_delay_min": 60.290217798692375
+    }
+  ]
+}
